@@ -60,6 +60,14 @@ brew install --cask iterm2
 # 切换焦点窗口
 ctrl +h/j/k/l
 
+
+
+Ctrl+h   切到左边窗口(通常是文件树)
+Ctrl+l   切到右边窗口(编辑区)
+Ctrl+j   切到下边窗口
+Ctrl+k   切到上边窗口
+
+
 # 调整窗口大小
 
 ctrl + w  然后按 + / - 调整高度  < >  调整宽度
