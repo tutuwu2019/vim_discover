@@ -48,14 +48,14 @@ brew install --cask iterm2
 ```shell
 
 #  垂直分割
-\:vsp  
+:vsp  
 
 # 左右分割
-\:vs
+:vs
 
 
 # 拆分并打开指定文件
-\:vsp 文件名
+:vsp 文件名
 
 # 切换焦点窗口
 ctrl +h/j/k/l
@@ -68,7 +68,7 @@ ctrl + w  然后按 + / - 调整高度  < >  调整宽度
 
 
 关闭当前窗口
-\:q
+:q
 
 ctrl + w  然后按 c
 
@@ -77,7 +77,7 @@ ctrl + w  然后按 c
 ctrl + w 然后按 o
 
 或者
-\:only
+:only
 
 # 全部退出
 :qa
@@ -85,6 +85,15 @@ ctrl + w 然后按 o
 ```
 
 
+### 撤销&回退
+
+```shell
+
+u          撤销上一步操作
+u u u      再撤销三步(连按)
+Ctrl+r     重做(如果撤销多了想恢复回来)
+
+```
 
 
 
