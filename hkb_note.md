@@ -6,7 +6,10 @@
 1. 输入法切换
 control + 空格
 
-2. 切换程序
+![Uploading image.png…]()
+
+
+3. 切换程序
 
 cmd + table   
 cmd + shift + table 反向切换
